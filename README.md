@@ -152,8 +152,8 @@ Copyright © 2025 GigLabs. All rights reserved.
 ## Contact
 
 - Website: https://giglabs.com
-- Email: hello@giglabs.com
-- Phone: +91 9xxxxxxxxx
+- Email: contact@giglabs.com
+- Phone: +91 98765 43210
 
 ## Credits
 

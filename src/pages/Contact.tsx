@@ -48,8 +48,8 @@ const Contact = () => {
         </svg>
       ),
       title: 'Email',
-      value: 'hello@giglabs.com',
-      link: 'mailto:hello@giglabs.com',
+      value: 'contact@giglabs.com',
+      link: 'mailto:contact@giglabs.com',
     },
     {
       icon: (
@@ -58,8 +58,8 @@ const Contact = () => {
         </svg>
       ),
       title: 'Phone',
-      value: '+91 9xxxxxxxxx',
-      link: 'tel:+919xxxxxxxxx',
+      value: '+91 98765 43210',
+      link: 'tel:+919876543210',
     },
     {
       icon: (

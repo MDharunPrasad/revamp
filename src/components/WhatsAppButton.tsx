@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 
 const WhatsAppButton = () => {
-  const phoneNumber = '919xxxxxxxxx' // Replace with actual number
+  const phoneNumber = '919876543210' // Replace with your actual number
   const message = 'Hi! I would like to know more about GigLabs services.'
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
 
